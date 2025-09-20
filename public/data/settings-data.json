@@ -1,0 +1,101 @@
+{
+  "profile": {
+    "id": "current-user",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@sawschool.edu",
+    "phone": "+1 (555) 123-4567",
+    "bio": "Experienced educator passionate about student success and innovative teaching methods.",
+    "position": "Senior Teacher",
+    "department": "Mathematics",
+    "avatar": "/avatars/john-doe.jpg",
+    "joinDate": "2023-09-01",
+    "lastLogin": "2025-01-15"
+  },
+  "notifications": {
+    "emailNotifications": true,
+    "pushNotifications": false,
+    "taskReminders": true,
+    "weeklyReports": true,
+    "assignmentUpdates": true,
+    "gradePublished": true,
+    "meetingReminders": true,
+    "systemMaintenance": false
+  },
+  "systemPreferences": {
+    "language": "en",
+    "timezone": "EST",
+    "theme": "light",
+    "dateFormat": "MM/DD/YYYY",
+    "timeFormat": "12-hour",
+    "startPage": "dashboard",
+    "itemsPerPage": 10,
+    "autoSave": true
+  },
+  "security": {
+    "twoFactorEnabled": false,
+    "lastPasswordChange": "2024-11-15",
+    "activeSessions": 3,
+    "loginHistory": [
+      {
+        "timestamp": "2025-01-15T09:30:00Z",
+        "device": "Windows PC - Chrome",
+        "location": "New York, NY",
+        "ip": "192.168.1.100"
+      },
+      {
+        "timestamp": "2025-01-14T14:22:00Z",
+        "device": "iPhone - Safari",
+        "location": "New York, NY",
+        "ip": "192.168.1.105"
+      },
+      {
+        "timestamp": "2025-01-13T08:15:00Z",
+        "device": "iPad - Safari",
+        "location": "New York, NY",
+        "ip": "192.168.1.102"
+      }
+    ]
+  },
+  "preferences": {
+    "roles": [
+      { "value": "teacher", "label": "Teacher" },
+      { "value": "senior-teacher", "label": "Senior Teacher" },
+      { "value": "administrator", "label": "Administrator" },
+      { "value": "principal", "label": "Principal" }
+    ],
+    "departments": [
+      { "value": "mathematics", "label": "Mathematics" },
+      { "value": "science", "label": "Science" },
+      { "value": "english", "label": "English" },
+      { "value": "history", "label": "History" },
+      { "value": "physical-education", "label": "Physical Education" },
+      { "value": "administration", "label": "Administration" }
+    ],
+    "languages": [
+      { "value": "en", "label": "English" },
+      { "value": "es", "label": "Spanish" },
+      { "value": "fr", "label": "French" },
+      { "value": "de", "label": "German" },
+      { "value": "zh", "label": "Chinese" }
+    ],
+    "timezones": [
+      { "value": "UTC", "label": "UTC" },
+      { "value": "EST", "label": "Eastern Time (EST)" },
+      { "value": "PST", "label": "Pacific Time (PST)" },
+      { "value": "CST", "label": "Central Time (CST)" },
+      { "value": "MST", "label": "Mountain Time (MST)" }
+    ],
+    "themes": [
+      { "value": "light", "label": "Light Mode" },
+      { "value": "dark", "label": "Dark Mode" },
+      { "value": "auto", "label": "Auto (System)" }
+    ],
+    "dateFormats": [
+      { "value": "MM/DD/YYYY", "label": "MM/DD/YYYY (US)" },
+      { "value": "DD/MM/YYYY", "label": "DD/MM/YYYY (UK)" },
+      { "value": "YYYY-MM-DD", "label": "YYYY-MM-DD (ISO)" },
+      { "value": "DD MMM YYYY", "label": "DD MMM YYYY" }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Create School Management Dashboard",
+      "description": "Design and implement a comprehensive dashboard for school administrators",
+      "status": "in-progress",
+      "priority": "high",
+      "assignee": {
+        "id": "user-1",
+        "name": "Alex Johnson",
+        "email": "alex.johnson@example.com",
+        "avatar": "/avatars/alex-johnson.jpg"
+      },
+      "dueDate": "2025-10-15T10:00:00Z",
+      "createdAt": "2025-09-20T09:30:00Z",
+      "updatedAt": "2025-09-20T14:20:00Z",
+      "subtasks": [
+        {
+          "id": "subtask-1",
+          "title": "Design UI Mockups",
+          "description": "Create wireframes and UI mockups for all dashboard components",
+          "status": "completed",
+          "priority": "high",
+          "assignee": {
+            "id": "user-1",
+            "name": "Alex Johnson",
+            "email": "alex.johnson@example.com",
+            "avatar": "/avatars/alex-johnson.jpg"
+          },
+          "dueDate": "2025-09-25T10:00:00Z",
+          "createdAt": "2025-09-20T09:30:00Z",
+          "updatedAt": "2025-09-20T12:15:00Z",
+          "images": [
+            "/images/dashboard-mockup-1.png",
+            "/images/dashboard-mockup-2.png"
+          ]
+        },
+        {
+          "id": "subtask-2",
+          "title": "Implement Student Overview Section",
+          "description": "Create components to display student statistics and information",
+          "status": "in-progress",
+          "priority": "medium",
+          "assignee": {
+            "id": "user-1",
+            "name": "Alex Johnson",
+            "email": "alex.johnson@example.com",
+            "avatar": "/avatars/alex-johnson.jpg"
+          },
+          "dueDate": "2025-10-05T10:00:00Z",
+          "createdAt": "2025-09-20T09:32:00Z",
+          "updatedAt": "2025-09-20T14:20:00Z",
+          "images": [
+            "/images/student-overview-component.png",
+            "/images/student-stats-chart.png",
+            "/images/enrollment-graph.png"
+          ]
+        },
+        {
+          "id": "subtask-3",
+          "title": "Integrate API Endpoints",
+          "description": "Connect dashboard components to backend API for real-time data",
+          "status": "todo",
+          "priority": "high",
+          "assignee": {
+            "id": "user-1",
+            "name": "Alex Johnson",
+            "email": "alex.johnson@example.com",
+            "avatar": "/avatars/alex-johnson.jpg"
+          },
+          "dueDate": "2025-10-10T10:00:00Z",
+          "createdAt": "2025-09-20T09:35:00Z",
+          "updatedAt": "2025-09-20T09:35:00Z",
+          "images": [
+            "/images/api-documentation.png",
+            "/images/endpoint-testing.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "task-2",
+      "title": "Develop Parent Communication Portal",
+      "description": "Build a portal for parents to view student progress and communicate with teachers",
+      "status": "todo",
+      "priority": "medium",
+      "assignee": {
+        "id": "user-2",
+        "name": "Maria Garcia",
+        "email": "maria.garcia@example.com",
+        "avatar": "/avatars/maria-garcia.jpg"
+      },
+      "dueDate": "2025-11-01T10:00:00Z",
+      "createdAt": "2025-09-19T11:20:00Z",
+      "updatedAt": "2025-09-19T11:20:00Z",
+      "subtasks": [
+        {
+          "id": "subtask-4",
+          "title": "Design Message Interface",
+          "description": "Create UI for parent-teacher messaging system",
+          "status": "todo",
+          "priority": "medium",
+          "assignee": {
+            "id": "user-2",
+            "name": "Maria Garcia",
+            "email": "maria.garcia@example.com",
+            "avatar": "/avatars/maria-garcia.jpg"
+          },
+          "dueDate": "2025-10-01T10:00:00Z",
+          "createdAt": "2025-09-19T11:20:00Z",
+          "updatedAt": "2025-09-19T11:20:00Z",
+          "images": [
+            "/images/message-ui-design.png",
+            "/images/chat-interface-mockup.png",
+            "/images/messaging-flow-diagram.png",
+            "/images/notification-popup.png"
+          ]
+        },
+        {
+          "id": "subtask-5",
+          "title": "Implement Notification System",
+          "description": "Set up real-time notifications for important updates",
+          "status": "todo",
+          "priority": "high",
+          "assignee": {
+            "id": "user-2",
+            "name": "Maria Garcia",
+            "email": "maria.garcia@example.com",
+            "avatar": "/avatars/maria-garcia.jpg"
+          },
+          "dueDate": "2025-10-15T10:00:00Z",
+          "createdAt": "2025-09-19T11:22:00Z",
+          "updatedAt": "2025-09-19T11:22:00Z",
+          "images": [
+            "/images/notification-system-architecture.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Alex Johnson",
+      "email": "alex.johnson@example.com",
+      "role": "Frontend Developer",
+      "avatar": "/avatars/alex-johnson.jpg"
+    },
+    {
+      "id": "user-2",
+      "name": "Maria Garcia",
+      "email": "maria.garcia@example.com",
+      "role": "UI/UX Designer",
+      "avatar": "/avatars/maria-garcia.jpg"
+    }
+  ]
+}
